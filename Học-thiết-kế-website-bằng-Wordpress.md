@@ -1,0 +1,1 @@
+Không cần biết về lập trình bạn vẫn có thể tạo được một website thật chuyên nghiệp. Khóa [học thiêt kế website bằng Wordpress](http://hoclaptrinhweb.org/hoc-thiet-ke-web/hoc-thiet-ke-website-bang-wordpress.html) sẽ giúp bạn tự tay xây dựng nên bất kỳ trang web nào với những tính năng chuyên nghiệp chỉ trong vài ngày với mã nguồn mở Wordpress
